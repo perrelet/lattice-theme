@@ -1,0 +1,3 @@
+<?php
+
+Digitalis\App::render();

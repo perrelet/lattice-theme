@@ -9,7 +9,7 @@ This theme contains no templates, markup, or logic. WordPress handles content an
 All requests funnel through a single entry point:
 
 ```
-WordPress Request → index.php → Digitalis\App::render()
+WordPress Request → index.php → Lattice\App::render()
 ```
 
 `App::render()` delegates to the Layout System (defined in the framework plugin) which resolves the correct Layout and Page_View based on request context, post type, and priority.
@@ -31,7 +31,7 @@ The first cover was a WebGL shader that ran live on the themes screen. It never 
 
 ## Dependencies
 
-- [LatticeWP](https://github.com/perrelet/digitalis-framework) plugin (provides `Digitalis\App` and the full rendering pipeline)
+- [LatticeWP](https://github.com/perrelet/digitalis-framework) plugin (provides `Lattice\App` and the full rendering pipeline)
 
 ## Commits
 

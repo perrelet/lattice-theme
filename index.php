@@ -1,3 +1,3 @@
 <?php
 
-Digitalis\App::render();
+Lattice\App::render();
